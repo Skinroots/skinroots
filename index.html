@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkinRoots — From Nature, With Care</title>
+<meta name="description" content="SkinRoots — thoughtfully made skincare rooted in natural ingredients.">
+<style>
+:root{--ink:#263127;--muted:#6f756d;--paper:#f7f3eb;--cream:#efe8da;--line:#dcd5c8;--white:#fffdf9;--accent:#7a8b68}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.5}
+a{text-decoration:none;color:inherit}.top{background:var(--ink);color:#fff;padding:8px 18px;text-align:center;font:12px Arial,sans-serif;letter-spacing:.08em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+.logo{font-size:27px;letter-spacing:.05em}.tag{font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:28px;font:13px Arial,sans-serif}.cart{border:1px solid var(--ink);padding:9px 14px}
+.hero{min-height:600px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 8%;background:var(--cream)}
+.hero h1{font-size:clamp(46px,6vw,82px);font-weight:400;line-height:.98;margin:12px 0 22px}.eyebrow{font:12px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.hero p{font-size:19px;max-width:520px;color:#51584f}.btn{display:inline-block;background:var(--ink);color:white;padding:14px 24px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:15px}.visual{min-height:460px;background:linear-gradient(135deg,#d9d1bf,#b8bea6);display:flex;align-items:center;justify-content:center;position:relative}.visual:after{content:"SKINROOTS";font-size:52px;letter-spacing:.08em;transform:rotate(-90deg);opacity:.15}
+section{padding:75px 8%}.sectionhead{text-align:center;max-width:650px;margin:0 auto 40px}.sectionhead h2{font-size:42px;font-weight:400;margin:5px 0 12px}.sectionhead p{color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{padding:35px 18px;background:var(--white);border:1px solid var(--line);text-align:center}.cat b{display:block;font-size:19px;font-weight:400;margin-bottom:8px}.cat span{font:11px Arial,sans-serif;color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:var(--white);border:1px solid var(--line);padding-bottom:18px}.pic{aspect-ratio:1/1;background:#ddd7c9;display:flex;align-items:center;justify-content:center;color:#6d735f;font:11px Arial,sans-serif;letter-spacing:.12em}.product h3{font-size:20px;font-weight:400;margin:15px 16px 5px}.product p{margin:0 16px;color:var(--muted);font:13px Arial,sans-serif}.price{margin:12px 16px!important;color:var(--ink)!important;font-weight:bold!important}.mini{margin:0 16px;padding:10px 0;border-top:1px solid var(--line);font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--white)}.story h2{font-size:48px;font-weight:400;line-height:1.05}.storybox{min-height:390px;background:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;padding:50px;font-size:25px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.value{padding:25px 0;border-top:1px solid var(--ink)}.value h3{font-size:20px;font-weight:400;margin:0 0 8px}.value p{font:13px Arial,sans-serif;color:var(--muted)}
+.cta{text-align:center;background:var(--ink);color:#fff;padding:90px 8%}.cta h2{font-size:48px;font-weight:400;margin:0 0 10px}.cta p{color:#d7dbd2}.cta .btn{background:#fff;color:var(--ink)}
+footer{padding:40px 8%;display:flex;justify-content:space-between;gap:30px;font:12px Arial,sans-serif}.footerlinks{display:flex;gap:20px}
+@media(max-width:850px){.links{display:none}.hero,.story{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr 1fr}section{padding:55px 6%}.hero{padding:55px 6%}}
+@media(max-width:520px){.products,.categories,.values{grid-template-columns:1fr}.hero h1{font-size:52px}.story h2,.cta h2{font-size:38px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="top">SMALL-BATCH SKINCARE • FROM NATURE, WITH CARE</div>
+<nav>
+  <div><div class="logo">SkinRoots</div><div class="tag">From Nature, With Care</div></div>
+  <div class="links"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#ingredients">Ingredients</a><a href="#contact">Contact</a><a class="cart" href="#shop">Cart (0)</a></div>
+</nav>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Rooted in nature. Made with care.</div>
+    <h1>Skincare that feels closer to home.</h1>
+    <p>Thoughtfully made skincare using natural ingredients and simple, purposeful formulations — for everyday rituals your skin can enjoy.</p>
+    <a class="btn" href="#shop">Shop SkinRoots</a>
+  </div>
+  <div class="visual" aria-label="SkinRoots product photography placeholder">PRODUCT PHOTOGRAPHY</div>
+</section>
+
+<section>
+  <div class="sectionhead"><div class="eyebrow">Explore</div><h2>Find your SkinRoots</h2><p>Start with what your skin and your everyday ritual need.</p></div>
+  <div class="categories">
+    <a class="cat" href="#shop"><b>Soaps</b><span>Everyday cleansing</span></a>
+    <a class="cat" href="#shop"><b>Face Care</b><span>Serums, gels & creams</span></a>
+    <a class="cat" href="#shop"><b>Bath & Body</b><span>Slow down & soak</span></a>
+    <a class="cat" href="#shop"><b>Hair Care</b><span>Rooted hair rituals</span></a>
+    <a class="cat" href="#shop"><b>Gift Sets</b><span>Thoughtful little rituals</span></a>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="sectionhead"><div class="eyebrow">Shop</div><h2>A few favourites to begin</h2><p>We'll expand this collection with SkinRoots' final 20–25 core SKUs.</p></div>
+  <div class="products">
+    <article class="product"><div class="pic">SOAP PHOTO</div><h3>Cold Process Soap</h3><p>Small-batch cleansing with a rich, comforting lather.</p><p class="price">₹90</p><div class="mini">Order on WhatsApp</div></article>
+    <article class="product"><div class="pic">FACE SERUM PHOTO</div><h3>Face Serum</h3><p>A focused daily ritual for skin that deserves extra care.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
+    <article class="product"><div class="pic">BATH SALT PHOTO</div><h3>Detox Bath Salt</h3><p>A relaxing soak for the end of a long day.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
+    <article class="product"><div class="pic">LIP BALM PHOTO</div><h3>Lip Balm</h3><p>Simple, nourishing care for soft everyday lips.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
+  </div>
+</section>
+
+<section id="ingredients">
+  <div class="sectionhead"><div class="eyebrow">Our approach</div><h2>Know what goes on your skin.</h2><p>We believe skincare should be understandable. We choose ingredients with purpose and formulate with care.</p></div>
+  <div class="values">
+    <div class="value"><h3>Natural ingredients</h3><p>Ingredient-led formulas inspired by nature.</p></div>
+    <div class="value"><h3>Thoughtfully formulated</h3><p>Every ingredient has a reason to be there.</p></div>
+    <div class="value"><h3>Small-batch care</h3><p>Made with the attention a growing homegrown brand can give.</p></div>
+    <div class="value"><h3>No unnecessary harshness</h3><p>Carefully considered everyday skincare.</p></div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="storybox">A homegrown skincare story,<br>rooted in care.</div>
+  <div><div class="eyebrow">Our Story</div><h2>Beauty doesn't need to be complicated.</h2><p>SkinRoots began with a simple idea: create skincare that brings the goodness of thoughtfully chosen ingredients into everyday routines — without making skincare feel intimidating.</p><p>We are growing one batch, one product and one customer at a time.</p><a class="btn" href="#contact">Meet SkinRoots</a></div>
+</section>
+
+<section>
+  <div class="sectionhead"><div class="eyebrow">Stay connected</div><h2>Skin education, not skin confusion.</h2><p>Follow SkinRoots for ingredient explainers, honest skincare tips, formulation stories and new launches.</p><a class="btn" href="#contact">Follow SkinRoots</a></div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="eyebrow">Ready when you are</div><h2>Find your SkinRoots.</h2><p>Tell us what you're looking for and we'll help you choose.</p>
+  <a class="btn" href="https://wa.me/" target="_blank" rel="noopener">Order on WhatsApp</a>
+</section>
+</main>
+
+<footer>
+  <div><strong>SkinRoots</strong><br>From Nature, With Care</div>
+  <div class="footerlinks"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#ingredients">Ingredients</a><a href="#contact">Contact</a></div>
+  <div>© 2026 SkinRoots</div>
+</footer>
+</body>
+</html>
