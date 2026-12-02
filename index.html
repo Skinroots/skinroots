@@ -1,99 +1,42 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SkinRoots — From Nature, With Care</title>
-<meta name="description" content="SkinRoots — thoughtfully made skincare rooted in natural ingredients.">
 <style>
-:root{--ink:#263127;--muted:#6f756d;--paper:#f7f3eb;--cream:#efe8da;--line:#dcd5c8;--white:#fffdf9;--accent:#7a8b68}
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.5}
-a{text-decoration:none;color:inherit}.top{background:var(--ink);color:#fff;padding:8px 18px;text-align:center;font:12px Arial,sans-serif;letter-spacing:.08em}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
-.brand-logo{width:145px;height:auto;display:block;object-fit:contain}
-.links{display:flex;gap:28px;font:13px Arial,sans-serif}.cart{border:1px solid var(--ink);padding:9px 14px}
-.hero{min-height:600px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 8%;background:var(--cream)}
-.hero h1{font-size:clamp(46px,6vw,82px);font-weight:400;line-height:.98;margin:12px 0 22px}.eyebrow{font:12px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
-.hero p{font-size:19px;max-width:520px;color:#51584f}.btn{display:inline-block;background:var(--ink);color:white;padding:14px 24px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:15px}.visual{min-height:460px;background:linear-gradient(135deg,#d9d1bf,#b8bea6);display:flex;align-items:center;justify-content:center;position:relative}.visual:after{content:"SKINROOTS";font-size:52px;letter-spacing:.08em;transform:rotate(-90deg);opacity:.15}
-section{padding:75px 8%}.sectionhead{text-align:center;max-width:650px;margin:0 auto 40px}.sectionhead h2{font-size:42px;font-weight:400;margin:5px 0 12px}.sectionhead p{color:var(--muted)}
-.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{padding:35px 18px;background:var(--white);border:1px solid var(--line);text-align:center}.cat b{display:block;font-size:19px;font-weight:400;margin-bottom:8px}.cat span{font:11px Arial,sans-serif;color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:var(--white);border:1px solid var(--line);padding-bottom:18px}.pic{aspect-ratio:1/1;background:#ddd7c9;display:flex;align-items:center;justify-content:center;color:#6d735f;font:11px Arial,sans-serif;letter-spacing:.12em}.product h3{font-size:20px;font-weight:400;margin:15px 16px 5px}.product p{margin:0 16px;color:var(--muted);font:13px Arial,sans-serif}.price{margin:12px 16px!important;color:var(--ink)!important;font-weight:bold!important}.mini{margin:0 16px;padding:10px 0;border-top:1px solid var(--line);font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--white)}.story h2{font-size:48px;font-weight:400;line-height:1.05}.storybox{min-height:390px;background:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;padding:50px;font-size:25px}
-.values{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.value{padding:25px 0;border-top:1px solid var(--ink)}.value h3{font-size:20px;font-weight:400;margin:0 0 8px}.value p{font:13px Arial,sans-serif;color:var(--muted)}
-.cta{text-align:center;background:var(--ink);color:#fff;padding:90px 8%}.cta h2{font-size:48px;font-weight:400;margin:0 0 10px}.cta p{color:#d7dbd2}.cta .btn{background:#fff;color:var(--ink)}
-footer{padding:40px 8%;display:flex;justify-content:space-between;gap:30px;font:12px Arial,sans-serif}.footerlinks{display:flex;gap:20px}
-@media(max-width:850px){.links{display:none}.hero,.story{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr 1fr}section{padding:55px 6%}.hero{padding:55px 6%}}
-@media(max-width:520px){.products,.categories,.values{grid-template-columns:1fr}.hero h1{font-size:52px}.story h2,.cta h2{font-size:38px}footer{flex-direction:column}}
-</style>
-</head>
-<body>
+:root{--ink:#263127;--muted:#6f756d;--paper:#f7f3eb;--cream:#efe8da;--line:#dcd5c8;--white:#fffdf9}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:Georgia,serif;line-height:1.5}
+a{color:inherit;text-decoration:none}button{cursor:pointer}
+.top{background:var(--ink);color:#fff;text-align:center;padding:8px;font:11px Arial;letter-spacing:.1em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:5}
+.logo{width:145px}.links{display:flex;gap:26px;font:12px Arial;text-transform:uppercase;letter-spacing:.06em}
+.hero{padding:75px 8%;background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(48px,6vw,80px);font-weight:400;line-height:1;margin:12px 0 20px}.eyebrow{font:11px Arial;letter-spacing:.16em;text-transform:uppercase}
+.hero p{font-size:18px;color:#555c53;max-width:520px}.btn{display:inline-block;background:var(--ink);color:white;padding:13px 20px;font:11px Arial;letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
+.visual{height:420px;background:linear-gradient(135deg,#d9d1bf,#b8bea6);display:flex;align-items:center;justify-content:center;font:11px Arial;letter-spacing:.12em}
+section{padding:65px 8%}h2{font-size:42px;font-weight:400;margin:6px 0 12px}.intro{text-align:center;max-width:720px;margin:0 auto 35px}.intro p,.note{color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{background:var(--white);border:1px solid var(--line);padding:25px 12px;text-align:center}
+.shopbar{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:20px}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}.filter{padding:8px 12px;background:transparent;border:1px solid var(--line);font:10px Arial;text-transform:uppercase}.filter.active{background:var(--ink);color:#fff}
+.note{background:#f0eadf;border:1px solid var(--line);padding:12px 15px;font:12px Arial;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:var(--white);border:1px solid var(--line)}.photo{aspect-ratio:1;background:#e3ded3;display:flex;align-items:center;justify-content:center;text-align:center;color:#7a806f;font:10px Arial;letter-spacing:.1em}.photo small{font-size:8px}.info{padding:15px}.info>small{font:9px Arial;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.info h3{font-size:19px;font-weight:400;margin:6px 0 2px}.info span{font:11px Arial;color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:13px;padding-top:11px}.row b{font-size:17px}.row button{background:transparent;border:1px solid var(--ink);padding:7px 10px;font:9px Arial;text-transform:uppercase}
+.story{background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.storybox{min-height:330px;background:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.value{border-top:1px solid var(--ink);padding-top:18px}.value h3{font-size:19px;font-weight:400;margin:0 0 6px}.value p{font:12px Arial;color:var(--muted)}
+.cta{background:var(--ink);color:#fff;text-align:center}.cta p{color:#d7dbd2}footer{padding:35px 8%;display:flex;justify-content:space-between;font:11px Arial}
+.modal{display:none;position:fixed;inset:0;background:#0008;z-index:20;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modalbox{background:var(--paper);padding:30px;max-width:430px;width:100%}.modalbox h3{font-size:28px;font-weight:400}.close{float:right;background:none;border:0;font-size:22px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.categories{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.links a{display:none}.hero,.story{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr 1fr}.shopbar{display:block}}
+@media(max-width:430px){.grid,.categories,.values{grid-template-columns:1fr}footer{display:block}}
+</style></head><body>
 <div class="top">SMALL-BATCH SKINCARE • FROM NATURE, WITH CARE</div>
-<nav>
-  <div><img class="brand-logo" src="skinroots-original-logo.png" alt="SkinRoots — From Nature, With Care"></div>
-  <div class="links"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#ingredients">Ingredients</a><a href="#contact">Contact</a><a class="cart" href="#shop">Cart (0)</a></div>
-</nav>
+<nav><a href="#"><img class="logo" src="skinroots-original-logo.png" alt="SkinRoots — From Nature, With Care"></a><div class="links"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a><a href="https://wa.me/917993556783" target="_blank" rel="noopener">WhatsApp</a></div></nav>
+<section class="hero"><div><div class="eyebrow">Rooted in nature. Made with care.</div><h1>Skincare that feels closer to home.</h1><p>Thoughtfully made skincare using natural ingredients and simple, purposeful formulations — for everyday rituals your skin can enjoy.</p><a class="btn" href="#shop">Explore the collection</a></div><div class="visual">PRODUCT PHOTOGRAPHY</div></section>
+<section><div class="intro"><div class="eyebrow">Explore</div><h2>Find your SkinRoots</h2><p>Browse our current collection by category.</p></div><div class="categories"><a class="cat" href="#shop" onclick="filter('Face Care')">Face Care</a><a class="cat" href="#shop" onclick="filter('Body Care')">Body Care</a><a class="cat" href="#shop" onclick="filter('Hair Care')">Hair Care</a><a class="cat" href="#shop" onclick="filter('Soaps')">Soaps</a><a class="cat" href="#shop" onclick="filter('Lip Care')">Lip Care</a></div></section>
+<section id="shop"><div class="shopbar"><div><div class="eyebrow">Shop</div><h2>The SkinRoots Collection</h2></div><p class="note">Current customer-facing prices are shown. Detailed ingredients, usage information and product photographs will be added as each product is finalized.</p></div>
+<div class="filters"><button class="filter active" onclick="filter('All')">All</button><button class="filter" onclick="filter('Face Care')">Face</button><button class="filter" onclick="filter('Body Care')">Body</button><button class="filter" onclick="filter('Hair Care')">Hair</button><button class="filter" onclick="filter('Lip Care')">Lips</button><button class="filter" onclick="filter('Soaps')">Soaps</button><button class="filter" onclick="filter('Fragrance')">Fragrance</button><button class="filter" onclick="filter('Wellness')">Wellness</button></div>
+<div class="grid" id="grid"><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Skin Glow Serum</h3><span>10 ml</span><div class="row"><b>₹249</b><button onclick="enquire('Skin Glow Serum')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Skin Rejuvenating Serum</h3><span>10 ml</span><div class="row"><b>₹249</b><button onclick="enquire('Skin Rejuvenating Serum')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Under-eye Roll-on</h3><span>—</span><div class="row"><b>₹349</b><button onclick="enquire('Under-eye Roll-on')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>5-in-1 Cream</h3><span>50 g</span><div class="row"><b>₹349</b><button onclick="enquire('5-in-1 Cream')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Anti-pigmentation Cream</h3><span>—</span><div class="row"><b>₹349</b><button onclick="enquire('Anti-pigmentation Cream')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Acne Control Cream</h3><span>—</span><div class="row"><b>₹299</b><button onclick="enquire('Acne Control Cream')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Face Gel</h3><span>50 g</span><div class="row"><b>₹249</b><button onclick="enquire('Face Gel')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Face Wash</h3><span>100 g</span><div class="row"><b>₹179</b><button onclick="enquire('Face Wash')">Enquire</button></div></div></article><article class="card" data-cat="Face Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Face Care</small><h3>Kumkumadi</h3><span>10 ml</span><div class="row"><b>₹399</b><button onclick="enquire('Kumkumadi')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Body Lotion</h3><span>100 ml</span><div class="row"><b>₹249</b><button onclick="enquire('Body Lotion')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Foot Cream</h3><span>50 g</span><div class="row"><b>₹299</b><button onclick="enquire('Foot Cream')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Body Wash</h3><span>100 g</span><div class="row"><b>₹199</b><button onclick="enquire('Body Wash')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Body Polish</h3><span>100 g</span><div class="row"><b>₹299</b><button onclick="enquire('Body Polish')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Detox Bath Salt</h3><span>200 g</span><div class="row"><b>₹249</b><button onclick="enquire('Detox Bath Salt')">Enquire</button></div></div></article><article class="card" data-cat="Body Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Body Care</small><h3>Herbal Bath Powder</h3><span>100 g</span><div class="row"><b>₹199</b><button onclick="enquire('Herbal Bath Powder')">Enquire</button></div></div></article><article class="card" data-cat="Hair Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Hair Care</small><h3>Herbal Hair Oil</h3><span>100 ml</span><div class="row"><b>₹349</b><button onclick="enquire('Herbal Hair Oil')">Enquire</button></div></div></article><article class="card" data-cat="Hair Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Hair Care</small><h3>Hair Spray</h3><span>100 ml</span><div class="row"><b>₹249</b><button onclick="enquire('Hair Spray')">Enquire</button></div></div></article><article class="card" data-cat="Hair Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Hair Care</small><h3>Hair Serum</h3><span>10 ml</span><div class="row"><b>₹249</b><button onclick="enquire('Hair Serum')">Enquire</button></div></div></article><article class="card" data-cat="Hair Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Hair Care</small><h3>Powder Shampoo</h3><span>100 g</span><div class="row"><b>₹229</b><button onclick="enquire('Powder Shampoo')">Enquire</button></div></div></article><article class="card" data-cat="Lip Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Lip Care</small><h3>Lip Balm</h3><span>—</span><div class="row"><b>₹179</b><button onclick="enquire('Lip Balm')">Enquire</button></div></div></article><article class="card" data-cat="Lip Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Lip Care</small><h3>Lip Scrub</h3><span>—</span><div class="row"><b>₹179</b><button onclick="enquire('Lip Scrub')">Enquire</button></div></div></article><article class="card" data-cat="Lip Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Lip Care</small><h3>Lip Serum</h3><span>—</span><div class="row"><b>₹249</b><button onclick="enquire('Lip Serum')">Enquire</button></div></div></article><article class="card" data-cat="Lip Care"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Lip Care</small><h3>Lipstick</h3><span>—</span><div class="row"><b>₹349</b><button onclick="enquire('Lipstick')">Enquire</button></div></div></article><article class="card" data-cat="Fragrance"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Fragrance</small><h3>Perfume Roll-on</h3><span>10 ml</span><div class="row"><b>₹199</b><button onclick="enquire('Perfume Roll-on')">Enquire</button></div></div></article><article class="card" data-cat="Soaps"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Soaps</small><h3>Cold Process Soap</h3><span>100 g</span><div class="row"><b>₹199</b><button onclick="enquire('Cold Process Soap')">Enquire</button></div></div></article><article class="card" data-cat="Soaps"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Soaps</small><h3>Melt & Pour Soap</h3><span>100 g</span><div class="row"><b>₹119</b><button onclick="enquire('Melt & Pour Soap')">Enquire</button></div></div></article><article class="card" data-cat="Soaps"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Soaps</small><h3>Whipped Cream Soap</h3><span>50 g</span><div class="row"><b>₹399</b><button onclick="enquire('Whipped Cream Soap')">Enquire</button></div></div></article><article class="card" data-cat="Wellness"><div class="photo">PRODUCT PHOTO<br><small>coming soon</small></div><div class="info"><small>Wellness</small><h3>Aromatherapy Oil</h3><span>100 ml</span><div class="row"><b>₹299</b><button onclick="enquire('Aromatherapy Oil')">Enquire</button></div></div></article></div></section>
+<section id="approach"><div class="intro"><div class="eyebrow">Our approach</div><h2>Know what goes on your skin.</h2><p>We believe skincare should be understandable, with ingredients chosen thoughtfully and products made with care.</p></div><div class="values"><div class="value"><h3>Natural ingredients</h3><p>Ingredient-led formulas inspired by nature.</p></div><div class="value"><h3>Thoughtfully formulated</h3><p>Products made with a purposeful approach.</p></div><div class="value"><h3>Small-batch care</h3><p>Made with attention and care.</p></div><div class="value"><h3>Growing transparently</h3><p>More detailed product information will be added as the range is finalized.</p></div></div></section>
+<section class="story" id="story"><div class="storybox">A homegrown skincare story,<br>rooted in care.</div><div><div class="eyebrow">Our Story</div><h2>Beauty doesn't need to be complicated.</h2><p>SkinRoots is built around a simple idea: bring thoughtfully chosen ingredients and everyday skincare rituals closer to home.</p><p>We are growing one product, one batch and one customer at a time.</p></div></section>
+<section class="cta" id="contact"><div class="eyebrow">SkinRoots</div><h2>From Nature, With Care.</h2><p>Have a question or want to place an order? Message us directly on WhatsApp.</p><a class="btn" href="https://wa.me/917993556783?text=Hello%20SkinRoots%2C%20I%27d%20like%20to%20know%20more%20about%20your%20products." target="_blank" rel="noopener">Chat on WhatsApp</a> <a class="btn" href="#shop">Browse products</a></section>
+<footer><div><b>SkinRoots</b><br>From Nature, With Care<br><a href="https://wa.me/917993556783" target="_blank" rel="noopener">WhatsApp: +91 79935 56783</a></div><div>© 2026 SkinRoots</div></footer>
 
-<main>
-<section class="hero">
-  <div>
-    <div class="eyebrow">Rooted in nature. Made with care.</div>
-    <h1>Skincare that feels closer to home.</h1>
-    <p>Thoughtfully made skincare using natural ingredients and simple, purposeful formulations — for everyday rituals your skin can enjoy.</p>
-    <a class="btn" href="#shop">Shop SkinRoots</a>
-  </div>
-  <div class="visual" aria-label="SkinRoots product photography placeholder">PRODUCT PHOTOGRAPHY</div>
-</section>
-
-<section>
-  <div class="sectionhead"><div class="eyebrow">Explore</div><h2>Find your SkinRoots</h2><p>Start with what your skin and your everyday ritual need.</p></div>
-  <div class="categories">
-    <a class="cat" href="#shop"><b>Soaps</b><span>Everyday cleansing</span></a>
-    <a class="cat" href="#shop"><b>Face Care</b><span>Serums, gels & creams</span></a>
-    <a class="cat" href="#shop"><b>Bath & Body</b><span>Slow down & soak</span></a>
-    <a class="cat" href="#shop"><b>Hair Care</b><span>Rooted hair rituals</span></a>
-    <a class="cat" href="#shop"><b>Gift Sets</b><span>Thoughtful little rituals</span></a>
-  </div>
-</section>
-
-<section id="shop">
-  <div class="sectionhead"><div class="eyebrow">Shop</div><h2>A few favourites to begin</h2><p>We'll expand this collection with SkinRoots' final 20–25 core SKUs.</p></div>
-  <div class="products">
-    <article class="product"><div class="pic">SOAP PHOTO</div><h3>Cold Process Soap</h3><p>Small-batch cleansing with a rich, comforting lather.</p><p class="price">₹90</p><div class="mini">Order on WhatsApp</div></article>
-    <article class="product"><div class="pic">FACE SERUM PHOTO</div><h3>Face Serum</h3><p>A focused daily ritual for skin that deserves extra care.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
-    <article class="product"><div class="pic">BATH SALT PHOTO</div><h3>Detox Bath Salt</h3><p>A relaxing soak for the end of a long day.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
-    <article class="product"><div class="pic">LIP BALM PHOTO</div><h3>Lip Balm</h3><p>Simple, nourishing care for soft everyday lips.</p><p class="price">Coming soon</p><div class="mini">Ask about this product</div></article>
-  </div>
-</section>
-
-<section id="ingredients">
-  <div class="sectionhead"><div class="eyebrow">Our approach</div><h2>Know what goes on your skin.</h2><p>We believe skincare should be understandable. We choose ingredients with purpose and formulate with care.</p></div>
-  <div class="values">
-    <div class="value"><h3>Natural ingredients</h3><p>Ingredient-led formulas inspired by nature.</p></div>
-    <div class="value"><h3>Thoughtfully formulated</h3><p>Every ingredient has a reason to be there.</p></div>
-    <div class="value"><h3>Small-batch care</h3><p>Made with the attention a growing homegrown brand can give.</p></div>
-    <div class="value"><h3>No unnecessary harshness</h3><p>Carefully considered everyday skincare.</p></div>
-  </div>
-</section>
-
-<section class="story" id="story">
-  <div class="storybox">A homegrown skincare story,<br>rooted in care.</div>
-  <div><div class="eyebrow">Our Story</div><h2>Beauty doesn't need to be complicated.</h2><p>SkinRoots began with a simple idea: create skincare that brings the goodness of thoughtfully chosen ingredients into everyday routines — without making skincare feel intimidating.</p><p>We are growing one batch, one product and one customer at a time.</p><a class="btn" href="#contact">Meet SkinRoots</a></div>
-</section>
-
-<section>
-  <div class="sectionhead"><div class="eyebrow">Stay connected</div><h2>Skin education, not skin confusion.</h2><p>Follow SkinRoots for ingredient explainers, honest skincare tips, formulation stories and new launches.</p><a class="btn" href="#contact">Follow SkinRoots</a></div>
-</section>
-
-<section class="cta" id="contact">
-  <div class="eyebrow">Ready when you are</div><h2>Find your SkinRoots.</h2><p>Tell us what you're looking for and we'll help you choose.</p>
-  <a class="btn" href="https://wa.me/" target="_blank" rel="noopener">Order on WhatsApp</a>
-</section>
-</main>
-
-<footer>
-  <div><strong>SkinRoots</strong><br>From Nature, With Care</div>
-  <div class="footerlinks"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#ingredients">Ingredients</a><a href="#contact">Contact</a></div>
-  <div>© 2026 SkinRoots</div>
-</footer>
-</body>
-</html>
+<script>
+function filter(c){document.querySelectorAll('.card').forEach(x=>x.style.display=(c==='All'||x.dataset.cat===c)?'block':'none');document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));event?.target?.classList.add('active')}
+function enquire(n){const message=`Hello SkinRoots, I'm interested in ${n}. Please share more details and availability.`;window.open('https://wa.me/917993556783?text='+encodeURIComponent(message),'_blank','noopener')}
+</script></body></html>
